@@ -1,0 +1,49 @@
+body {
+  margin: 0;
+  font-family: 'geneva';
+  background-color: white;
+}
+
+.container {
+  display: flex;
+  max-width: 600px;
+  margin: 70px auto;
+  background-color:beige;
+  box-shadow: 0 4px 10px black;
+  border-radius: 12px;  
+}
+
+.izq {
+  background-color: #0287e0;
+  padding: 20px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.fotocaja img {
+  width: 150px;
+  height: 150px;
+  object-fit: cover;
+  border-radius: 50%;
+  border: 4px solid white;
+}
+
+.der {
+  flex: 1;
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 15px;
+  font-size: 16px;
+  color: #333;
+}
+
+.der img {  
+  margin-right: 10px;
+  width: 24px;
+  height: 24px;
+}
+
+
